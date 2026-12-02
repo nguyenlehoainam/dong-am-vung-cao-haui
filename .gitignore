@@ -16,6 +16,7 @@
 
 # Machine-specific files and local environment values
 node_modules/
+.vercel/
 .env
 .env.*
 !.env.example

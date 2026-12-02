@@ -13,7 +13,19 @@ node serve.mjs
 
 Mở [http://127.0.0.1:4173](http://127.0.0.1:4173). Nhấn `Ctrl+C` để dừng server.
 
-## Cấu trúc
+## Deploy lên Vercel
+
+Import repository từ GitHub, chọn nhánh `main` và để **Root Directory** là `./`. File `vercel.json` ở thư mục gốc đã cấu hình phục vụ website tĩnh:
+
+- **Application Preset:** `Other`.
+- **Build Command:** để trống, không cần chạy `node serve.mjs`.
+- **Install Command:** để trống.
+- **Output Directory:** `xuan-yeu-thuong/dist`.
+- **Environment Variables:** không cần.
+
+Có thể đặt Project Name là `dong-am-vung-cao-haui`, sau đó bấm **Deploy**. Nếu đã đặt các giá trị override khác trên giao diện Vercel, sửa lại theo các giá trị trên.
+
+## Thư mục dự án
 
 - `images/`: bộ ảnh gốc.
 - `xuan-yeu-thuong/dist/`: website tĩnh, gồm HTML, CSS, JavaScript và ảnh được dùng trên web.
