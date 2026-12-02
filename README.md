@@ -1,1 +1,29 @@
-# -ng--m-V-ng-Cao-HAUI
+# Xuân yêu thương – Đông ấm vùng cao
+
+Landing page kêu gọi đồng hành cùng chương trình của **Trường Công Nghệ Thông Tin và Truyền Thông – Đại Học Công Nghiệp Hà Nội**, kèm công cụ tạo và tải thiệp cảm ơn PNG.
+
+## Chạy trên máy
+
+Cần Node.js. Không cần cài thêm thư viện hoặc chạy bước build.
+
+```powershell
+cd xuan-yeu-thuong
+node serve.mjs
+```
+
+Mở [http://127.0.0.1:4173](http://127.0.0.1:4173). Nhấn `Ctrl+C` để dừng server.
+
+## Cấu trúc
+
+- `images/`: bộ ảnh gốc.
+- `xuan-yeu-thuong/dist/`: website tĩnh, gồm HTML, CSS, JavaScript và ảnh được dùng trên web.
+- `xuan-yeu-thuong/dist/photos.js`: danh sách ảnh cho chức năng tạo thiệp.
+- `xuan-yeu-thuong/dist/assets/`: ảnh, logo và khung thiệp được website tải trực tiếp.
+- `xuan-yeu-thuong/examples/`: thiệp mẫu đã xuất.
+- `xuan-yeu-thuong/ARTWORK.md`: thông tin tài nguyên minh họa.
+
+Thêm ảnh vào `images/` chưa tự đưa ảnh đó lên giao diện; cần bổ sung bản ảnh phục vụ website trong `dist/assets/` và cập nhật danh sách hoặc đường dẫn tương ứng.
+
+Có thể phục vụ trực tiếp nội dung thư mục `xuan-yeu-thuong/dist/` bằng hosting tĩnh. Cấu hình Sites hiện tại nằm trong `xuan-yeu-thuong/.openai/hosting.json`.
+
+Thông tin tài khoản tiếp nhận ủng hộ và lịch trình chưa được cung cấp; website hiện chưa tiếp nhận tiền hoặc ghi nhận đăng ký đóng góp.

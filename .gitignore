@@ -1,0 +1,26 @@
+# Local design tools and repository metadata
+/impeccable/
+**/.git/
+
+# Local previews and superseded design experiments
+/xuan-yeu-thuong/contact-sheet.jpg
+/xuan-yeu-thuong/DESIGN-impeccable-reverted.md
+/xuan-yeu-thuong/dist/giving.css
+/xuan-yeu-thuong/dist/assets/classroom.jpg
+/xuan-yeu-thuong/dist/assets/highland-children.jpg
+/xuan-yeu-thuong/dist/assets/learning.jpg
+/xuan-yeu-thuong/dist/assets/mountain-school.jpg
+/xuan-yeu-thuong/dist/assets/reference.jpg
+/xuan-yeu-thuong/dist/assets/school.jpg
+/xuan-yeu-thuong/dist/assets/warm-coats.jpg
+
+# Machine-specific files and local environment values
+node_modules/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+*.log
+
+# dist/ is intentionally tracked: this is a buildless static website.
